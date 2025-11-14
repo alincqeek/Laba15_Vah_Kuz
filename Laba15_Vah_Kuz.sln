@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laba15_Vah_Kuz", "Laba15_Vah_Kuz.csproj", "{8491336D-BC15-4AE7-B78B-A8182E3A661C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DZ_Focus_Timer", "DZ_Focus_Timer\DZ_Focus_Timer.csproj", "{8113BBAB-2E57-4303-B368-4E30DA0F0930}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8491336D-BC15-4AE7-B78B-A8182E3A661C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8491336D-BC15-4AE7-B78B-A8182E3A661C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8491336D-BC15-4AE7-B78B-A8182E3A661C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8491336D-BC15-4AE7-B78B-A8182E3A661C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8113BBAB-2E57-4303-B368-4E30DA0F0930}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8113BBAB-2E57-4303-B368-4E30DA0F0930}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8113BBAB-2E57-4303-B368-4E30DA0F0930}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8113BBAB-2E57-4303-B368-4E30DA0F0930}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DB13EC54-8AFC-41C9-B6B4-0B5AB1338C86}
+	EndGlobalSection
+EndGlobal
