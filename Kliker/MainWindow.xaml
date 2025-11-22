@@ -1,0 +1,16 @@
+﻿<Window x:Class="Kliker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Kliker"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid RenderTransformOrigin="0.499,0.126">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" >
+            <TextBlock x:Name="CounterText" Text="Счетчик: 0"
+                       FontSize="24"  Margin="0,20,0,0" />
+            <Button Content="Кликни меня" Height="40" Width="150" FontSize="16" Click="Button_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
